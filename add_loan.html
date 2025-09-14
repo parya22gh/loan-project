@@ -1,0 +1,12 @@
+
+<h1>Add New Loan</h1>
+<form method="post">
+  {% csrf_token %}
+  Name: <input type="text" name="name"><br>
+  Amount: <input type="number" step="0.01" name="amount"><br>
+  Interest Rate: <input type="number" step="0.01" name="interest_rate"><br>
+  Start Date: <input type="date" name="start_date"><br>
+  End Date: <input type="date" name="end_date"><br>
+  <button type="submit">Save</button>
+</form>
+<a href="/">Back to List</a>

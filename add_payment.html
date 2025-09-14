@@ -1,0 +1,9 @@
+
+<h1>Add Payment for {{ loan.name }}</h1>
+<form method="post">
+  {% csrf_token %}
+  Date: <input type="date" name="date"><br>
+  Amount: <input type="number" step="0.01" name="amount"><br>
+  <button type="submit">Save</button>
+</form>
+<a href="/">Back to List</a>

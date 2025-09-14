@@ -1,0 +1,16 @@
+
+<h1>Loan List</h1>
+<a href="/add_loan/">Add New Loan</a>
+<ul>
+  {% for loan in loans %}
+    <li>
+      {{ loan.name }} - {{ loan.amount }} - {{ loan.interest_rate }}% - {{ loan.start_date }} to {{ loan.end_date }}
+      <a href="/add_payment/{{ loan.id }}/">Add Payment</a>
+      <ul>
+        {% for payment in loan.payments.all %}
+          <li>{{ payment.date }} - {{ payment.amount }}</li>
+        {% endfor %}
+      </ul>
+    </li>
+  {% endfor %}
+</ul>
